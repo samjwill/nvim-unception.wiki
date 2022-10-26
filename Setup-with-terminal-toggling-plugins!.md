@@ -6,7 +6,7 @@ To do this with FTerm.nvim, you would add something along the lines of this to y
 ```
 vim.keymap.set('t', '<C-\\><C-N>', '<C-\\><C-N><CMD>lua require("FTerm").toggle()<CR>')
 ```
-The idea will be the same for whatever terminal-toggling plugin that you decide to use. Note that by adding this keymap, any time you use press `<C-\><C-N>` in the built-in terminal emulator, your plugin terminal emulator will get toggled. If there is a command that can be run specifically to toggle the terminal off rather than toggle it on or off, it will be preferable to map to that instead.
+The idea will be the same for whatever terminal-toggling plugin that you decide to use. Note that by adding this keymap, any time you press `<C-\><C-N>` in the built-in terminal emulator, your plugin terminal emulator will get toggled. If there is a command that can be run specifically to toggle the terminal off rather than toggle it on or off, it will be preferable to map to that instead.
 
 In your config for nvim-unception, you will need to set the requested file buffers to be opened in new tabs rather than in the window that has focus. See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
