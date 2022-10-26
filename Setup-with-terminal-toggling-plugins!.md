@@ -1,4 +1,4 @@
-If you would like to be able to open files from inside of the terminal provided by [fterm.nvim](https://github.com/numToStr/FTerm.nvim) (or perhaps your other terminal-toggling plugins), you can do that too!
+If you would like to be able to open files from inside of the terminal provided by [FTerm.nvim](https://github.com/numToStr/FTerm.nvim) (or perhaps your other terminal-toggling plugins), you can do that too!
 
 In your config, you will probably want to include a keymap to automatically toggle the terminal off whenever the server receives the command to open a new file. With nvim-unception, the nested Neovim session sends `<C-N><C-\>` (see `:help CTRL-\_CTRL-N`) to the server session in order to tell the terminal to exit insert mode, so we'll hook into that.
 
