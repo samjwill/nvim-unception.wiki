@@ -8,7 +8,7 @@ vim.keymap.set('t', '<C-\\><C-N>', '<C-\\><C-N><CMD>lua require("FTerm").toggle(
 ```
 The idea will be the same for whatever terminal-toggling plugin that you decide to use.
 
-In your config for nvim-unception, set new terminal buffers to be opened in new tabs. See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
+In your config for nvim-unception, set new terminal buffers to be opened in new tabs rather than in the window that has focus. See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
     use
     {
