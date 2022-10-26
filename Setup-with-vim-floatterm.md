@@ -2,7 +2,7 @@ If you would like to be able to open files from inside of the terminal provided 
 
 In your config for floaterm, you will probably want to include a keymap to automatically toggle the terminal off whenever the server receives the command to open a new file. The nested Neovim session sends `<C-N><C-\>` (see `:help CTRL-\_CTRL-N`) to the server session in order to tell the terminal to exit insert mode, so we'll hook into that.
 
-To do this, you would add something along the lines this to your config for floaterm:
+To do this, you would add something along the lines of this to your config for floaterm:
 ```
 vim.keymap.set('t', '<C-\\><C-N>', '<C-\\><C-N><CMD>lua require("FTerm").toggle()<CR>')
 ```
