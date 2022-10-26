@@ -18,4 +18,4 @@ In your config for nvim-unception, set new terminal buffers to be opened in new 
     }
 ```
 
-Voila! Neovim sessions launched from the toggled terminal now cause the requested file to be opened in a new tab instead!
+Voila! Neovim sessions launched from the floating terminal now cause the requested file to be opened in a new tab instead!
