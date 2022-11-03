@@ -12,13 +12,13 @@ Note that by adding this keymap, any time you press `<C-\><C-N>` in the built-in
 
 In your config for nvim-unception, you will need to set the requested file buffers to be opened in new tabs rather than in the window that has focus. See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
-    use
-    {
-        "samjwill/nvim-unception",
-        config = function()
-            vim.g.unception_open_buffer_in_new_tab = true
-        end
-    }
+use
+{
+    "samjwill/nvim-unception",
+    config = function()
+        vim.g.unception_open_buffer_in_new_tab = true
+    end
+}
 ```
 
 Voila! Neovim sessions launched from the floating terminal now cause the requested file to be opened in a new tab instead!
