@@ -1,4 +1,4 @@
-_EDIT: As of a recent update, some of this information is out of date. The nested session no longer sends `<C-\\><C-N>` to escape terminal-insert mode. Pretty sure this doesn't conflict with most terminal-toggling plugins, but I will toy around with this to confirm when I get some free time._
+_EDIT: As of a recent update, some of this information is out of date. The nested session no longer sends `<C-\\><C-N>` to escape terminal-insert mode. Hopefully this doesn't cause issues with most terminal-toggling plugins, but I will need to toy around with this to confirm when I get some free time._
 
 If you would like to be able to open files from inside of the terminal provided by [FTerm.nvim](https://github.com/numToStr/FTerm.nvim) (or perhaps your other terminal-toggling plugins), you can do that too!
 
