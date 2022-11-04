@@ -1,3 +1,5 @@
+_EDIT: As of a recent update, some of this information is out of date. The nested session no longer sends <C-\\><C-N> to escape terminal-insert mode. Pretty sure this doesn't conflict with most terminal-toggling plugins, but I will toy around with this to confirm when I get some free time._
+
 If you would like to be able to open files from inside of the terminal provided by [FTerm.nvim](https://github.com/numToStr/FTerm.nvim) (or perhaps your other terminal-toggling plugins), you can do that too!
 
 In your config, you will probably want to include a keymap to automatically toggle the terminal off whenever the server receives the command to open a new file. With nvim-unception, the nested Neovim session tells the server session to execute `<C-\><C-N>` (see `:help CTRL-\_CTRL-N`) in order to exit terminal-insert mode, so we'll need to hook into that. Basically, `<C-\><C-N>` needs to toggle the terminal off, or you might get some odd behavior.
