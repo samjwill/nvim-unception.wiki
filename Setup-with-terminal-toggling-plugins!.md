@@ -2,7 +2,7 @@ The main setting we'll want to enable is opening files in new tabs. Before getti
 
 I have a [PR](https://github.com/samjwill/nvim-unception/pull/43) that would facilitate handling this odd behavior a bit better, but I'm not sure if there's demand for it honestly, so I'm hesitant to merge it. If you want to be able to dismiss the terminal in the tab that was navigated away from, open an issue and let me know!
 
-See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
+For a basic setup, see the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
 use
 {
