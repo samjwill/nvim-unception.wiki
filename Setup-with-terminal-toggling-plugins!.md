@@ -14,7 +14,7 @@ vim.api.nvim_create_autocmd(
 ```
 The idea will be the same for whatever terminal-toggling plugin you're using. You want to dismiss the terminal whenever an edit request is received.
 
-Note that by adding the autocmd above, if you use unception on regular terminal buffers, this will also cause toggling of the floating terminal window. This is probably undesirable, so if your terminal-toggling plugin provides a command which only hides the floating terminal rather than shows or hides it, it will be preferable to bind to that instead.
+Note that by adding the autocmd above, if you use unception on regular terminal buffers, this will also cause toggling of the floating terminal window. This is probably undesirable, so if your terminal-toggling plugin provides a command which only hides the floating terminal rather than shows or hides it (or you are able to check visibility of the terminal before toggling it), it will be preferable to bind to that instead.
 
 With that out of the way, for a basic setup that opens files in new tabs, see the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
