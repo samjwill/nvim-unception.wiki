@@ -16,7 +16,7 @@ The idea will be the same for whatever terminal-toggling plugin you're using. Yo
 
 Note that by adding the autocmd above, if you use unception on regular terminal buffers, this will also cause toggling of the floating terminal window. This is probably undesirable, so if your terminal-toggling plugin provides a command which only hides the floating terminal rather than shows or hides it (or you are able to check visibility of the terminal before toggling it), it will be preferable to bind to that instead.
 
-With that out of the way, for a basic setup that opens files in new tabs, see the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
+With that out of the way, the next option we want to enable is for the requested buffers to be opened in new tabs. See the following snippet for [Packer.nvim](https://github.com/wbthomason/packer.nvim):
 ```
 use
 {
