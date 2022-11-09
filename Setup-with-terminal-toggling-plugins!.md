@@ -1,6 +1,6 @@
 Before getting started, we should note that many, if not most terminal-toggling plugins are not made to handle navigating away from the terminal automatically upon a new tab opening. As a result, what can happen is that the requested file is opened in a new tab, but the floating terminal is still extant in the initial window that launched the edit request in the first place. This can cause some somewhat quirky behavior, depending on the terminal-toggling plugin you're using, but is mostly harmless.
 
-We can prevent this from occurring by creating an autocmd to dismiss the floating terminal whenever an edit request is received by the server session. For FTerm, the autocmd could look something like:
+We can prevent this from occurring by creating an autocmd to dismiss the floating terminal whenever an edit request is received by the server session. Unception provided a user event that you can hook into. For FTerm, the autocmd could look something like:
 ```
 vim.api.nvim_create_autocmd(
     "User",
