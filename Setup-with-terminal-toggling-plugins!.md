@@ -7,6 +7,7 @@ vim.api.nvim_create_autocmd(
     {
         pattern = "UnceptionEditRequestReceived",
         callback = function()
+            -- Toggle the terminal off.
             require('FTerm').toggle()
         end
     }
