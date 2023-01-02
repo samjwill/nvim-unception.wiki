@@ -22,7 +22,7 @@ With that out of the way, the next option we want to enable is for the requested
 use
 {
     "samjwill/nvim-unception",
-    config = function()
+    setup = function()
         vim.g.unception_open_buffer_in_new_tab = true
     end
 }
